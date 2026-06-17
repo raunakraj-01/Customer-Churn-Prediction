@@ -1,5 +1,4 @@
 # 🛡️ ChurnShield AI — Customer Churn Prediction System
-**RV College of Engineering | AI Experiential Learning Project 2026**
 
 ---
 

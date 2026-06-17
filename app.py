@@ -1,6 +1,5 @@
 """
 app.py — Customer Churn Prediction Dashboard
-RV College of Engineering | AI Experiential Learning Project
 """
 
 import streamlit as st
@@ -253,7 +252,6 @@ with st.sidebar:
     <div style='padding: 8px 4px 20px; text-align:center;'>
         <div style='font-size:2.2rem;'>🛡️</div>
         <div style='font-size:1.3rem; font-weight:800; background: linear-gradient(135deg, #6C63FF, #00F0FF); -webkit-background-clip:text; -webkit-text-fill-color:transparent;'>ChurnShield AI</div>
-        <div style='font-size:0.75rem; color:#6B7280; margin-top:4px; letter-spacing:1px; text-transform:uppercase;'>RV College of Engineering · ELP 2026</div>
     </div>
     """, unsafe_allow_html=True)
 
